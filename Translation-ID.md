@@ -18,7 +18,7 @@ npm install zustand
 
 ### Membuat store
 
-Store adalah *hook* yang dapat digunakan dalam bentuk: primitivesprimitif, objek, fungsi. Fungsi `set` digunakan untuk *mengubah* state.
+Store adalah *hook* yang dapat digunakan dalam bentuk: primitif, objek dan fungsi, dalam hal ini fungsi `set` digunakan untuk *mengubah* state.
 
 ```jsx
 import create from 'zustand'
