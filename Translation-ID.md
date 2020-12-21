@@ -273,7 +273,7 @@ const useStore = create(
 
 
 <overview>
-<summary>How to pipe middlewares</summary>
+<summary>Cara menghubungkan middlewares</summary>
 <details>
 
 ```js
@@ -297,7 +297,7 @@ For a TS example see the following [discussion](https://github.com/pmndrs/zustan
 </overview>
 
 <overview>
-<summary>How to type immer middleware in TypeScript</summary>
+<summary>Cara menggunakan immer middleware dalam bentuk TypeScript</summary>
 <details>
 
 ```ts
