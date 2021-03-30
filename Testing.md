@@ -20,7 +20,7 @@ const create = createState => {
 
 // Reset all stores after each test run
 afterEach(() => {
-  storeResetFns.forEach(resetFn => resetFn());
+  act(() => storeResetFns.forEach((resetFn) => resetFn()));
 });
 
 export default create;
