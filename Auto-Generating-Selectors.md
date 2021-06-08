@@ -6,7 +6,7 @@ const bears = useBearStore(state => state.bears)
 
 However, writing these could be tedious, but you can auto-generate them
 
-create the following function: `createSelectors`
+## create the following function: `createSelectors`
 
 ```typescript
 import create, { StateCreator, State, StoreApi, UseStore } from 'zustand'
@@ -31,7 +31,7 @@ function createSelectorHooks<StoreType extends State>(
 }
 ```
 
-If you have a store like this:
+## If you have a store like this:
 
 ```typescript
 interface BearState {
@@ -45,9 +45,13 @@ const useStoreBase = create<BearState>((set) => ({
 }));
 ```
 
-apple that function to your store: `const useStore = createSelectorFunctions(useStoreBase);`
+## apple that function to your store: 
 
-Now the selectors are auto generated:
+```typescript
+const useStore = createSelectorFunctions(useStoreBase);
+```
+
+## Now the selectors are auto generated:
 
 ```typescript
 // get the property
@@ -57,4 +61,6 @@ const bears = useStore.use.bears();
 const increase = useStore.use.increase();
 ```
 
-Or you can just `npm i auto-zustand-selectors-hook`
+## Libraries
+
+Or you can just `npm i (auto-zustand-selectors-hook)[https://github.com/Albert-Gao/auto-zustand-selectors-hook]`
