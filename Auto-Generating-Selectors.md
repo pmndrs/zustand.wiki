@@ -56,3 +56,5 @@ const bears = useStore.use.bears();
 // get the action
 const increase = useStore.use.increase();
 ```
+
+Or you can just `npm i auto-zustand-selectors-hook`
