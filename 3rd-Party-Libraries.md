@@ -2,6 +2,7 @@ Zustand provides bear necessities for state management which is great for most p
 
 > Disclaimer: These libraries may have bugs, limited maintenance, or other limitations and are not officially recommended by pmndrs or the zustand maintainers. This list is to provide a good starting point for someone looking to extend zustand's feature set.
 
+- [auto-zustand-selectors-hook](https://github.com/Albert-Gao/auto-zustand-selectors-hook) - Auto generate zustand hooks for you store with Typescript support
 - [zustand-persist](https://github.com/roadmanfong/zustand-persist) - Persist and rehydrate state
 - [simple-zustand-devtools](https://github.com/beerose/simple-zustand-devtools) - Inspect your zustand store in React DevTools 🐻⚛️
 - [zustand-store-addons](https://github.com/Diablow/zustand-store-addons) - React state management addons for zustand.
