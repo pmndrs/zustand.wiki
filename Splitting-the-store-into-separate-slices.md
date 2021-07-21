@@ -1,5 +1,3 @@
-## Splitting the store into separate slices
-  
 When your project is big with different kind of datas, for convenient coding you want to keep small files. 
 So, like combineReducers in Redux, you can split your store in various functions that will be able to access each other, keeping track of global state. 
 
