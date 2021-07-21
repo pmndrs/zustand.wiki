@@ -41,5 +41,5 @@ function App() {
 export default App;
 ```
 
-Obiously you can structure your code in different files :  
+Look at this code working with a structure in different files :  
 https://codesandbox.io/s/new-dawn-vl03k?file=/src/App.js
