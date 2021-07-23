@@ -38,3 +38,12 @@ export default App;
 
 Look at this code working in a structure with different files :   
 https://codesandbox.io/s/new-dawn-vl03k?file=/src/App.js
+
+______
+
+Here is the practice for TypeScrit users : 
+
+https://github.com/pmndrs/zustand/issues/508#issue-951331506
+https://codesandbox.io/s/nostalgic-voice-3knvd?file=/src/App.js
+
+
