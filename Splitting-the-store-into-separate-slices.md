@@ -41,7 +41,7 @@ https://codesandbox.io/s/new-dawn-vl03k?file=/src/App.js
 
 ______
 
-Here is the practice for TypeScrit users : 
+Here is the practice for TypeScript users : 
 
 https://github.com/pmndrs/zustand/issues/508#issue-951331506
 
