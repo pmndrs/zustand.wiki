@@ -18,6 +18,7 @@ Zustand provides bear necessities for state management which is great for most p
 - [zustand-middleware-computed-state](https://github.com/cmlarsen/zustand-middleware-computed-state) - This is a dead simple middleware for adding computed state to state management library Zustand.
 - [shared-zustand](https://github.com/Tom-Julux/shared-zustand) - cross-tab state sharing for zustand
 - [zustand-middleware-yjs](https://github.com/joebobmiles/zustand-middleware-yjs) - Middleware for synchronizing Zustand stores with Yjs.
+- [solid-zustand](https://github.com/wobsoriano/solid-zustand) - Zustand state management for Solid.
 
  
 
