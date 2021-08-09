@@ -19,7 +19,7 @@ Zustand provides bear necessities for state management which is great for most p
 - [shared-zustand](https://github.com/Tom-Julux/shared-zustand) - cross-tab state sharing for zustand
 - [zustand-middleware-yjs](https://github.com/joebobmiles/zustand-middleware-yjs) - Middleware for synchronizing Zustand stores with Yjs.
 - [solid-zustand](https://github.com/wobsoriano/solid-zustand) - Zustand state management for Solid.
-
+- [zustand-middleware-xstate](https://github.com/biowaffeln/zustand-middleware-xstate) - This middleware allows you to easily put your xstate state machines into a global zustand store.
  
 
 
