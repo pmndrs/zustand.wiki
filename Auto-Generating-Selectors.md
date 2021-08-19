@@ -45,7 +45,7 @@ const useStoreBase = create<BearState>((set) => ({
 }));
 ```
 
-## apple that function to your store: 
+## Apply that function to your store: 
 
 ```typescript
 const useStore = createSelectorFunctions(useStoreBase);
