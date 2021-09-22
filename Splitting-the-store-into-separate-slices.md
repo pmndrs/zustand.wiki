@@ -1,4 +1,4 @@
-As your project grows with varied forms of data, you want might want to keep your files small and manageable. 
+As your project grows with varied forms of data, you might want to keep your files small and manageable. 
 Like `combineReducers` in Redux, you can split your store into various functions that will be able to access each other, keeping track of global state. 
 
 ```jsx
