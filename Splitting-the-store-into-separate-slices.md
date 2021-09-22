@@ -1,5 +1,5 @@
-When your project is big with different kind of datas, for convenient coding you want to keep small files. 
-So, like combineReducers in Redux, you can split your store in various functions that will be able to access each other, keeping track of global state. 
+As your project grows with varied forms of data, you want might want to keep your files small and manageable. 
+Like `combineReducers` in Redux, you can split your store into various functions that will be able to access each other, keeping track of global state. 
 
 ```jsx
 
@@ -36,12 +36,12 @@ function App() {
 export default App;
 ```
 
-Look at this code working in a structure with different files :   
+Look at this code working in a structure with different files:   
 https://codesandbox.io/s/new-dawn-vl03k?file=/src/App.js
 
 ______
 
-Here is the practice for TypeScript users : 
+Here is the practice for TypeScript users: 
 
 https://github.com/pmndrs/zustand/issues/508#issue-951331506
 
