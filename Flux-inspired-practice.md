@@ -1,4 +1,4 @@
-Although zustand is an unopinionated library, here's one of recommended usages.
+Although zustand is an unopinionated library, here's one of the recommended usages.
 
 ```js
 const useStore = create((set) => ({
