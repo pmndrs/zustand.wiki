@@ -1,3 +1,5 @@
+## Deep nested object
+
 If you have a deep state object like this:
 
 ```ts
@@ -11,6 +13,8 @@ type State = {
 ```
 
 It's requires some effort to update the count value immutably.
+
+## Normal approach
 
 The normal approach is to copy state object with `...`:
 
@@ -31,12 +35,20 @@ The normal approach is to copy state object with `...`:
     })),
 ```
 
+This is very long!
+
+## With immer
+
 Many people use [immer](https://github.com/immerjs/immer) to update nested values:
 
 ```ts
   immerInc: () =>
     set(produce((state: State) => { ++state.deep.nested.obj.count })),
 ```
+
+What a reduction!
+
+## With optics-ts
 
 There's another option with [optics-ts](https://github.com/akheron/optics-ts/):
 
@@ -47,6 +59,6 @@ There's another option with [optics-ts](https://github.com/akheron/optics-ts/):
 
 Unlike immer, optics-ts doesn't use proxies nor mutation syntax.
 
----
+## CodeSandbox Demo
 
-CodeSandbox Demo: https://codesandbox.io/s/zustand-normal-immer-optics-updating-ynn3o?file=/src/App.tsx
+https://codesandbox.io/s/zustand-normal-immer-optics-updating-ynn3o?file=/src/App.tsx
