@@ -59,6 +59,17 @@ There's another option with [optics-ts](https://github.com/akheron/optics-ts/):
 
 Unlike immer, optics-ts doesn't use proxies nor mutation syntax.
 
+## With ramda
+
+You can also use [ramda](https://ramdajs.com/):
+
+```ts
+  ramdaInc: () =>
+    set(R.over(R.lensPath(["deep", "nested", "obj", "count"]), (c) => c + 1)),
+```
+
+This works with types as well as optics-ts.
+
 ## CodeSandbox Demo
 
-https://codesandbox.io/s/zustand-normal-immer-optics-updating-ynn3o?file=/src/App.tsx
+https://codesandbox.io/s/zustand-normal-immer-optics-ramda-updating-ynn3o?file=/src/App.tsx
