@@ -21,6 +21,7 @@ Zustand provides bear necessities for state management which is great for most p
 - [zustand-yjs](https://github.com/tandem-pt/zustand-yjs) - Zustand stores for Yjs structures.
 - [zusteller](https://github.com/timkindberg/zusteller) - Your global state savior. "Just hooks" + zustand.
 - [zustood](https://github.com/udecode/zustood) - 🐻‍❄️ A modular store factory using zustand
+- [zustand-rx](https://github.com/patdx/zustand-rx) - Zustand middleware with Rxjs
 
 
 
