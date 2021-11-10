@@ -416,3 +416,39 @@ const useHydration = () => {
   return hydrated
 }
 ```
+
+### How to can I use a custom storage engine?
+
+If the storage you want to use does not match the expected API, you can create your own storage:
+```ts
+import create from "zustand"
+import { persist, StateStorage } from "zustand/middleware"
+import { get, set, del } from 'idb-keyval' // can use anything: IndexedDB, Ionic Storage, etc.
+
+// Custom storage object
+const storage: StateStorage = {
+  getItem: async (name: string): Promise<string | null> => {
+    console.log(name, "has been retrieved");
+    return (await get(name)) || null
+  },
+  setItem: async (name: string, value: string): Promise<void> => {
+    console.log(name, "with value", value, "has been saved");
+    await set(name, value)
+  },
+  removeItem: async (name: string): Promise<void> => {
+    console.log(name, "has been deleted");
+    await del(name)
+  }
+}
+
+export const useStore = create(persist(
+  (set, get) => ({
+    fishes: 0,
+    addAFish: () => set({ fishes: get().fishes + 1 })
+  }),
+  {
+    name: "food-storage", // unique name
+    getStorage: () => storage,
+  }
+))
+```
