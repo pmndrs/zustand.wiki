@@ -1,6 +1,6 @@
 # Persist middleware
 
-The persist middleware able you to store your Zustand state in a storage (e.g. `localStorage`, `AsyncStorage`, `IndexedDB`, etc...) thus persisting it's data.
+The persist middleware ables you to store your Zustand state in a storage (e.g. `localStorage`, `AsyncStorage`, `IndexedDB`, etc...) thus persisting it's data.
 
 Note that this middleware does support both synchronous storages (e.g. `localStorage`) and asynchronous storages (e.g. `AsyncStorage`), but using an asynchronous storage does come with a cost.
 See [Hydration and asynchronous storages](#Hydration-and-asynchronous-storages) for more details.
@@ -22,14 +22,14 @@ export const useStore = create(persist(
 ))
 ```
 
-See the [Options](#Options) section for more details.
+See [Options](#Options) for more details.
 
 ## Options
 
 ### `name`
 
 This is the only required option.
-The given name is going to be the key used to store your Zustand state in the storage, thus it must be unique.
+The given name is going to be the key used to store your Zustand state in the storage, so it must be unique.
 
 ### `getStorage`
 
@@ -110,9 +110,9 @@ export const useStore = create(persist(
 
 > Default: `(state) => state`
 
-Ables you to omit some of the state values to be stored in the storage.
+Ables you to omit some of the state's fields to be stored in the storage.
 
-You could omit some fields using the following:
+You could omit multiple fields using the following:
 ```ts
 export const useStore = create(persist(
   (set, get) => ({
@@ -179,7 +179,7 @@ export const useStore = create(persist(
 
 > Default: `0`
 
-If you want to introduce a breaking change in your storage (e.g. rename a field), you can specify a new version number.
+If you want to introduce a breaking change in your storage (e.g. renaming a field), you can specify a new version number.
 By default, if the version in the storage does not match the version in the code, the stored value won't be used.
 
 See the `migrate` option below for more details about handling breaking changes.
@@ -191,17 +191,17 @@ See the `migrate` option below for more details about handling breaking changes.
 > Default: `(persistedState) => persistedState`
 
 You can use this option to handle versions migration.
-The migrate function takes the persisted state and the version number as arguments. It must return state compliant to the latest version.
+The migrate function takes the persisted state and the version number as arguments. It must return a state that is compliant to the latest version (the version in the code).
 
 For instance, if you want to rename a field, you can use the following:
 ```ts
 export const useStore = create(persist(
   (set, get) => ({
-    newField: 0, // this field was named otherwise in version 0
+    newField: 0, // let's say this field was named otherwise in version 0
   }),
   {
     // ...
-    version: 1, // this will trigger a migration if the version in the storage mismatches this one
+    version: 1, // a migration will be triggered if the version in the storage mismatches this one
     migrate: (persistedState, version) => {
       if (version === 0) {
         // if the stored value is in version 0, we rename the field to the new name
@@ -261,7 +261,7 @@ export const useStore = create(persist(
 
 ## API
 
-The persist api ables you to do a number of interactions with the persist middleware from inside or outside a React component.
+The persist api ables you to do numbers of interactions with the persist middleware from inside or outside a React component.
 
 ### `setOptions`
 
@@ -314,7 +314,7 @@ useStore.persist.hasHydrated();
 
 > Schema: `(listener: (state) => void) => () => void`
 
-The give listener will be called when the hydration process starts.
+The given listener will be called when the hydration process starts.
 
 ```ts
 const unsub = useStore.persist.onHydrate((state) => {
@@ -329,7 +329,7 @@ unsub();
 
 > Schema: `(listener: (state) => void) => () => void`
 
-The give listener will be called when the hydration process ends.
+The given listener will be called when the hydration process ends.
 
 ```ts
 const unsub = useStore.persist.onFinishHydration((state) => {
@@ -343,10 +343,10 @@ unsub();
 ## Hydration and asynchronous storages
 
 To explain what's the "cost" of asynchronous storages, you need to understand what's hydration.
-In a nutshell, hydration is the process of restoring the state from the storage and merging it with the current state.
+In a nutshell, hydration is the process of retrieving the persisted state from the storage and merging it with the current state.
 
 The persist middleware does two kinds of hydration: synchronous and asynchronous.
-If the given storage is synchronous (e.g. `localStorage`), hydration will be done synchronously, and if the given storage is asynchronous (e.g. `AsyncStorage`), hydration will be done ... 🥁 asynchronously.
+If the given storage is synchronous (e.g. `localStorage`), hydration will be done synchronously, if the given storage is asynchronous (e.g. `AsyncStorage`), hydration will be done ... 🥁 asynchronously.
 
 But what's the catch?
 Well, in synchronous hydration, the Zustand store will have been hydrated at its creation.
@@ -354,9 +354,9 @@ While in asynchronous hydration, the Zustand store will be hydrated later on, in
 
 Why does it matter?
 Asynchronous hydration can cause some unexpected behavior.
-For instance, if you use Zustand in a React app, the store won't be hydrated at the initial render. In cases where you app depends on the persisted value at page load, you might want to wait until the store is hydrated before showing anything (e.g. your app might think the user is not logged in because it's the default, while in reality the store has not been hydrated yet).
+For instance, if you use Zustand in a React app, the store won't be hydrated at the initial render. In cases where you app depends on the persisted value at page load, you might want to wait until the store has been hydrated before showing anything (e.g. your app might think the user is not logged in because it's the default, while in reality the store has not been hydrated yet).
 
-If your app does depends on the persisted value at page load, you can check the [How can I check if my store has been hydrated?](#how-can-I-check-if-my-store-has-been-hydrated) section in the Q/A.
+If your app does depends on the persisted state at page load, see [How can I check if my store has been hydrated?](#how-can-I-check-if-my-store-has-been-hydrated) in the Q/A.
 
 ## Q/A
 
