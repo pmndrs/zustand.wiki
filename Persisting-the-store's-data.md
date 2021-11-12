@@ -261,6 +261,8 @@ export const useStore = create(persist(
 
 ## API
 
+> Version: >=3.6.3
+
 The persist api ables you to do numbers of interactions with the persist middleware from inside or outside a React component.
 
 ### `setOptions`
