@@ -17,7 +17,7 @@ interface Selectors<StoreType> {
   }
 }
 
-function createSelectorHooks<StoreType extends State>(
+function createSelectors<StoreType extends State>(
   store: UseStore<StoreType>,
 ) {
   ;(store as any).use = {}
@@ -48,7 +48,7 @@ const useStoreBase = create<BearState>((set) => ({
 ## Apply that function to your store: 
 
 ```typescript
-const useStore = createSelectorFunctions(useStoreBase);
+const useStore = createSelectors(useStoreBase);
 ```
 
 ## Now the selectors are auto generated:
