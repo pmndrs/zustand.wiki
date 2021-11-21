@@ -1,6 +1,6 @@
 # Persist middleware
 
-The persist middleware ables you to store your Zustand state in a storage (e.g. `localStorage`, `AsyncStorage`, `IndexedDB`, etc...) thus persisting it's data.
+The persist middleware enables you to store your Zustand state in a storage (e.g. `localStorage`, `AsyncStorage`, `IndexedDB`, etc...) thus persisting it's data.
 
 Note that this middleware does support both synchronous storages (e.g. `localStorage`) and asynchronous storages (e.g. `AsyncStorage`), but using an asynchronous storage does come with a cost.
 See [Hydration and asynchronous storages](#Hydration-and-asynchronous-storages) for more details.
@@ -35,7 +35,7 @@ The given name is going to be the key used to store your Zustand state in the st
 
 > Default: `() => localStorage`
 
-Ables you to use your own storage.
+Enables you to use your own storage.
 Simply pass a function that returns the storage you want to use.
 
 Example:
@@ -110,7 +110,7 @@ export const useStore = create(persist(
 
 > Default: `(state) => state`
 
-Ables you to omit some of the state's fields to be stored in the storage.
+Enables you to omit some of the state's fields to be stored in the storage.
 
 You could omit multiple fields using the following:
 ```ts
@@ -129,7 +129,7 @@ export const useStore = create(persist(
 ))
 ```
 
-And you could allow only spesific fields using the following:
+Or you could allow only spesific fields using the following:
 ```ts
 export const useStore = create(persist(
   (set, get) => ({
@@ -147,7 +147,7 @@ export const useStore = create(persist(
 
 > Schema: `(state: Object) => ((state?: Object, error?: Error) => void) | void`
 
-This option ables you to pass a listener function that will be called when the storage is hydrated.
+This option enables you to pass a listener function that will be called when the storage is hydrated.
 
 Example:
 ```ts
@@ -263,13 +263,13 @@ export const useStore = create(persist(
 
 > Version: >=3.6.3
 
-The persist api ables you to do numbers of interactions with the persist middleware from inside or outside a React component.
+The persist api enables you to do numbers of interactions with the persist middleware from inside or outside a React component.
 
 ### `setOptions`
 
 > Schema: `(newOptions: PersistOptions) => void`
 
-This method ables you to change the middleware options. Note that the new options will be merged with the current ones.
+This method enables you to change the middleware options. Note that the new options will be merged with the current ones.
 
 For instance, this can be used to change the storage name:
 ```ts
@@ -419,7 +419,7 @@ const useHydration = () => {
 }
 ```
 
-### How to can I use a custom storage engine?
+### How can I use a custom storage engine?
 
 If the storage you want to use does not match the expected API, you can create your own storage:
 ```ts
