@@ -1,4 +1,6 @@
-The usage in readme is to put actions in store.
+The recommended usage in the Readme is to colocate actions within the store.
+
+For example:
 
 ```js
 export const useStore = create((set) => ({
@@ -9,11 +11,11 @@ export const useStore = create((set) => ({
 })
 ```
 
-This creates a self-contained store with actions.
+This creates a self-contained store with data and actions together. 
 
 ---
 
-The alternative approach is to define actions at module level.
+An alternative approach is to define actions at module level, external to the store. 
 
 ```js
 export const useStore = create(() => ({
@@ -26,6 +28,8 @@ export const inc = () => useStore.setState((state) => ({ count: state.count + 1 
 export const setText = (text) => useStore.setState({ text })
 ```
 
-This is more efficient because:
-- It doesn't require a hook to get an action, and
-- Code splitting is possible.
+This has a few advantages:
+- It doesn't require a hook to call an action,
+- It facilitates code splitting,
+
+While this pattern doesn't offer any downsides, some may prefer the documented approach in the Readme due to its encapsulated nature. 
