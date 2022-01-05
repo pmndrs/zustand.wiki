@@ -21,7 +21,6 @@ The normal approach is to copy state object with `...`:
 ```ts
   normalInc: () =>
     set((state) => ({
-      ...state,
       deep: {
         ...state.deep,
         nested: {
