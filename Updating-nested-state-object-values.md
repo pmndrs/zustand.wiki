@@ -12,7 +12,7 @@ type State = {
  }
 ```
 
-It's requires some effort to update the count value immutably.
+It requires some effort to update the count value immutably.
 
 ## Normal approach
 
