@@ -348,15 +348,15 @@ To explain what's the "cost" of asynchronous storages, you need to understand wh
 In a nutshell, hydration is the process of retrieving the persisted state from the storage and merging it with the current state.
 
 The persist middleware does two kinds of hydration: synchronous and asynchronous.
-If the given storage is synchronous (e.g. `localStorage`), hydration will be done synchronously, if the given storage is asynchronous (e.g. `AsyncStorage`), hydration will be done ... 🥁 asynchronously.
+If the given storage is synchronous (e.g. `localStorage`), hydration will be done synchronously. On the other hand, if the given storage is asynchronous (e.g. `AsyncStorage`), hydration will be done ... 🥁 asynchronously.
 
 But what's the catch?
-Well, in synchronous hydration, the Zustand store will have been hydrated at its creation.
-While in asynchronous hydration, the Zustand store will be hydrated later on, in a microtask.
+With synchronous hydration, the Zustand store will have been hydrated at its creation.
+While with asynchronous hydration, the Zustand store will be hydrated later on, in a microtask.
 
 Why does it matter?
-Asynchronous hydration can cause some unexpected behavior.
-For instance, if you use Zustand in a React app, the store won't be hydrated at the initial render. In cases where you app depends on the persisted value at page load, you might want to wait until the store has been hydrated before showing anything (e.g. your app might think the user is not logged in because it's the default, while in reality the store has not been hydrated yet).
+Asynchronous hydration can cause some unexpected behaviors.
+For instance, if you use Zustand in a React app, the store will *not* be hydrated at the initial render. In cases where you app depends on the persisted value at page load, you might want to wait until the store has been hydrated before showing anything (e.g. your app might think the user is not logged in because it's the default, while in reality the store has not been hydrated yet).
 
 If your app does depends on the persisted state at page load, see [How can I check if my store has been hydrated?](#how-can-I-check-if-my-store-has-been-hydrated) in the Q/A.
 
