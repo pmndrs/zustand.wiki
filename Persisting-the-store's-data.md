@@ -372,12 +372,17 @@ const useStore = create(
   persist(
     (set, get) => ({
       // ...
-      _hasHydrated: false
+      _hasHydrated: false,
+      setHasHydrated: (state) => {
+        set({
+          _hasHydrated: state
+        });
+      }
     }),
     {
       // ...
-      onRehydrateStorage: () => () => {
-        useStore.setState({ _hasHydrated: true })
+      onRehydrateStorage: () => (state) => {
+        state.setHasHydrated(true)
       }
     }
   )
