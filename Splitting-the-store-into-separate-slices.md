@@ -2,38 +2,51 @@ As your project grows with varied forms of data, you might want to keep your fil
 Like `combineReducers` in Redux, you can split your store into various functions that will be able to access each other, keeping track of global state. 
 
 ```jsx
+export type StoreSlice<T extends object, E extends object = T> = (
+  set: SetState<E extends T ? E : E & T>,
+  get: GetState<E extends T ? E : E & T>
+) => T;
 
-import create from 'zustand'
+interface IBearSlice {
+  eatFish: () => void;
+}
 
-const createBearSlice = (set, get) => ({
-   eatFish: () => set((prev) => ({ fishes: prev.fishes > 1 ? prev.fishes - 1 : 0}))
-})
+const createBearSlice: StoreSlice<IBearSlice, IFishSlice> = (set, get) => ({
+  eatFish: () =>
+    set((prev) => ({ fishes: prev.fishes > 1 ? prev.fishes - 1 : 0 })),
+  sayHello: () => {
+    console.log(`hello ${get().fishes} fishes`);
+  },
+});
 
-const createFishSlice = (set, get) => ({
-   fishes: 10
-})
+interface IFishSlice {
+  fishes: number;
+}
 
-const useStore = create( (set, get) => ({
-    ...createBearSlice(set, get),
-    ...createFishSlice(set, get)
-}))
+const createFishSlice: StoreSlice<IFishSlice> = (set, get) => ({
+  fishes: 10,
+});
+
+const createRootSlice = (set: SetState<any>, get: GetState<any>) => ({
+  ...createBearSlice(set, get),
+  ...createFishSlice(set, get),
+});
+
+const useStore = create(createRootSlice);
 
 function App() {
-
-  const fishes = useStore(state => state.fishes);
-  const eatFish = useStore(state => state.eatFish);
+  const fishes = useStore((state) => state.fishes);
+  const eatFish = useStore((state) => state.eatFish);
 
   return (
     <div className="App">
-      
       <p>Fishes : {fishes}</p>
-      <p><button onClick={eatFish}>Eat</button></p>
-    
+      <p>
+        <button onClick={eatFish}>Eat</button>
+      </p>
     </div>
   );
 }
-
-export default App;
 ```
 
 Look at this code working in a structure with different files:   
