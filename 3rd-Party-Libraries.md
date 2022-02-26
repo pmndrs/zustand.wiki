@@ -9,6 +9,7 @@ Zustand provides bear necessities for state management which is great for most p
 - [shared-zustand](https://github.com/Tom-Julux/shared-zustand) - cross-tab state sharing for zustand
 - [simple-zustand-devtools](https://github.com/beerose/simple-zustand-devtools) - Inspect your zustand store in React DevTools 🐻⚛️
 - [solid-zustand](https://github.com/wobsoriano/solid-zustand) - Zustand state management for Solid.
+- [vue-zustand](https://github.com/wobsoriano/vue-zustand) - State-management solution for Vue based on Zustand.
 - [zoov](https://github.com/InfiniteXyy/zoov) - Use 🐻 Zustand with Module-like api
 - [zundo](https://github.com/charkour/zundo) - 🍜 enable time-travel in your apps. undo/redo middleware for zustand
 - [zustand-constate](https://github.com/ntvinhit/zustand-constate) - Context based state management that use the power of both zustand and constate, and remove many cons of them
