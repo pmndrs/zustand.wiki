@@ -65,3 +65,4 @@ const increase = useStore.use.increase();
 
 - Or you can just `npm i auto-zustand-selectors-hook`
 - [auto-zustand-selectors-hook](https://github.com/Albert-Gao/auto-zustand-selectors-hook)
+- [zustood](https://github.com/udecode/zustood)
