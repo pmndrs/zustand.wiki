@@ -41,7 +41,7 @@ const useSlice = create<State & StateActions>((set, get) => ({
 ***
 
 ## Resetting multiple stores at once instead of individual stores
-(inspired from [here](https://github.com/pmndrs/zustand/issues/271)) We can create a wrapper method for create and keep a track of reset callbacks which we can loop through and execute.
+(inspired from [here](https://github.com/pmndrs/zustand/issues/271)) We can create a wrapper method for `create` and keep a track of reset callbacks which we can loop through and execute.
 ```typescript
 import actualCreate, { GetState, SetState, State, StateCreator, StoreApi, UseBoundStore } from 'zustand';
 
@@ -53,10 +53,9 @@ export const create: typeof actualCreate = <TState extends State>(
   const slice = actualCreate(createState);
   const initialState = slice.getState();
 
-  const resetter = () => {
+  resetters.push(() => {
     slice.setState(initialState, true);
-  };
-  resetters.push(resetter);
+  });
 
   return slice;
 };
