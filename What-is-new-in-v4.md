@@ -6,7 +6,7 @@ One note is v4 depends on [use-sync-external-store](https://npmjs.com/package/us
 There might be some bundling issues.
 Please report them if you encounter such cases.
 
-## TypeScript types are written
+## TypeScript types are rewritten
 
 To better support types with middleware, v4 TypeScript code is rewritten.
 Please find [docs/typescript.md](https://github.com/pmndrs/zustand/blob/main/docs/typescript.md) for more information.
