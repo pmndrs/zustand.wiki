@@ -129,7 +129,7 @@ export const useStore = create(persist(
 ))
 ```
 
-Or you could allow only spesific fields using the following:
+Or you could allow only specific fields using the following:
 ```ts
 export const useStore = create(persist(
   (set, get) => ({
