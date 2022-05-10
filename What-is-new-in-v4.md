@@ -18,6 +18,8 @@ v4 API exposes `createStore` and `useStore`, which are more flexible.
 Please read [this](https://github.com/pmndrs/zustand#react-context) for usage.
 If you are unsure about the usage, open [a new discussion](https://github.com/pmndrs/zustand/discussions/new).
 
+Counter example: https://codesandbox.io/s/polished-pond-4jn1e2
+
 ## Deprecated APIs are removed
 
 Some APIs are already deprecated in v3, and they are removed in v4. Please make sure to update to the latest version of v3 before migrating to v4.
