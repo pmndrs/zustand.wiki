@@ -4,6 +4,7 @@ Zustand provides bear necessities for state management which is great for most p
 
 - [@colorfy-software/zfy](https://colorfy-software.gitbook.io/zfy/) - 🧸 Useful helpers for state management in React with zustand.
 - [@dhmk/zustand-lens](https://github.com/dhmk083/dhmk-zustand-lens) - Lens support for zustand
+- [@liveblocks/zustand](https://github.com/liveblocks/liveblocks/tree/main/packages/liveblocks-zustand) - Liveblocks middleware to make your application multiplayer.
 - [auto-zustand-selectors-hook](https://github.com/Albert-Gao/auto-zustand-selectors-hook) - Auto generate zustand hooks for you store with Typescript support
 - [geschichte](https://github.com/BowlingX/geschichte) - zustand and immer based hook to manage query parameters
 - [mobz](https://github.com/2A5F/Mobz) - zustand style mobx api
