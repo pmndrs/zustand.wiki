@@ -14,7 +14,7 @@ store.setState((prev) => ({ obj: { count: prev.obj.count + 1 } })
 ```js
 import { proxy } from 'valtio'
 
-import state = proxy({ obj: { count: 0 } })
+const state = proxy({ obj: { count: 0 } })
 state.obj.count += 1
 ```
 
