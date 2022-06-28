@@ -13,6 +13,7 @@ const storeResetFns = new Set();
 
 // when creating a store, we get its initial state, create a reset function and add it in the set
 const create = createState => {
+  if (!createState) return create
   const store = actualCreate(createState);
   const initialState = store.getState();
   storeResetFns.add(() => store.setState(initialState, true));
