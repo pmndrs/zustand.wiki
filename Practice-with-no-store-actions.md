@@ -21,7 +21,7 @@ An alternative approach is to define actions at module level, external to the st
 export const useStore = create(() => ({
   count: 0,
   text: 'hello',
-})
+}))
 
 export const inc = () => useStore.setState((state) => ({ count: state.count + 1 }))
 
