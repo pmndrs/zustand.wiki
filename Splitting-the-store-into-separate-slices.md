@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/typescript.md#independent-slices-pattern
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/typescript.md#slices-pattern
