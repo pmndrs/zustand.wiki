@@ -47,3 +47,6 @@ const Component = () => {
 }
 ```
 
+## Other Links
+
+- https://twitter.com/dai_shi/status/1548294222574657536
