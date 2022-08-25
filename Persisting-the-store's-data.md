@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/persisting-store-data.md
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/integrations/persisting-store-data.md
