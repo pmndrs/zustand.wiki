@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/practice-with-no-store-actions.md
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/guides/practice-with-no-store-actions.md
