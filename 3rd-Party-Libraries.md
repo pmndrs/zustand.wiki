@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/3rd-party-libraries.md
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/integrations/3rd-party-libraries.md
