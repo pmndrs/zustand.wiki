@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/auto-generating-selectors.md
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/guides/auto-generating-selectors.md
