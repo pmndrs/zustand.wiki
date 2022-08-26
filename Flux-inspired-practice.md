@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/flux-inspired-practice.md
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/guides/flux-inspired-practice.md
