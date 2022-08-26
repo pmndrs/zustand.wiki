@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/updating-nested-state-object-values.md
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/guides/updating-nested-state-object-values.md
