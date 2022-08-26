@@ -1,1 +1,1 @@
-Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/testing.mdx
+Jump to new docs 👉 https://github.com/pmndrs/zustand/blob/main/docs/guides/testing.mdx
